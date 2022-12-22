@@ -1,4 +1,4 @@
-INTRODUCTION
+# INTRODUCTION
 Automatic packing system is a tecnological way of packing items in a very efficient way. They are the boon to businesses as they can take care of the entire packing process quickly and accurately. These machines are typically used in warehouses, factories and other large scale operations to package items quickly and accurately.
 
 NEED STATEMENT
