@@ -9,14 +9,10 @@ SL NO | FUNCTIONS FROM DESGINERS PERSPECTIVE
 2 | It should accept the user input
 3 | It should show indication
 4 | Indicate ON and OFF
-5 | Check storage unit before processing further
-6 | Dispensing quantities
-7 | Store material
-8 | Provision to refill
-9 | Notify when the stock is over
-10 | Take input from user about the quantity
-11 | Notify when material is dispensed
-12 | Stop dispensing process
+5 | Notify the damaged box
+6 | Sense about the quantity before packing 
+7 | Notify when the stock is over
+
 
 <!--EndFragment-->
 </body>
