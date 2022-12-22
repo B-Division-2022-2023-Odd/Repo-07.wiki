@@ -20,9 +20,9 @@ Packing materials: Packaging materials like packing tapes.
 ![image](https://user-images.githubusercontent.com/119602014/209131064-61b4aca8-e7f3-4e9a-8729-a5aa56e6ccf6.png)
 
 
-Softw
+ Softwares such as Arduino IDE will be needed to control the machine and ensure that the items are packaged correctly.
 ![image](https://user-images.githubusercontent.com/119602014/209131832-95b7d12f-4fa7-403d-961c-f112568d1dea.png)
-are: Softwares such as Arduino IDE will be needed to control the machine and ensure that the items are packaged correctly.
+## 
 
 Safety features: Safety features such as emergency stop buttons and protective guards must be included to ensure the safety of the workers using the machine. 
 ![image](https://user-images.githubusercontent.com/119602014/209132029-00dbae7c-b752-48e2-a178-2e9d1e40b712.png)
