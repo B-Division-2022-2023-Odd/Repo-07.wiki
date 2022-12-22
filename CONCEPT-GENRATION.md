@@ -25,7 +25,7 @@ SL NO | FUNCTIONS FROM DESGINERS PERSPECTIVE
 
 SL NO | SUBFUNCTION | MEANS 1 | MEANS 2
 -- | -- | -- | --
-1 | Move the box | Conveyor belt  | Hand mechanism
+1 | Move the box | Conveyor belt  | Hand mechanism |
 2 | pack the box  | Motor mechanics |
 3 | Indicate while packing | IR sensor | speaker | LED light |
 4 | label the box  | Tape roll packer | 
