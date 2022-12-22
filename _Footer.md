@@ -13,6 +13,7 @@ Sensors: A sensor is very usefull component for an automatic machine. These sens
 
 conveyor belt: A conveyor belt is needed to move items along the machine. This can be an automated system or a manual one. image
 
+
 Packing materials: Packaging materials such as jars and bio degradeble packets will be needed to package the items. image
 
 Software: Softwares such as Arduino IDE will be needed to control the machine and ensure that the items are packaged correctly. image
