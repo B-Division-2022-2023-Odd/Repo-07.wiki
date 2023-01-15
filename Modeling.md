@@ -13,3 +13,5 @@
 ![Screenshot (33)](https://user-images.githubusercontent.com/119602014/212533454-13c77ad9-d0fd-4243-b5d1-e7e762bb2c37.png)
 2.Model Right View
 ![Screenshot (35)](https://user-images.githubusercontent.com/119602014/212533533-aa4c409a-0650-4494-bc8d-5404c6ca943e.png)
+# 6.Circuit Connection
+![image](https://user-images.githubusercontent.com/119602014/212534331-cf891787-b120-4ea2-a061-2cbe2b89228a.png)
