@@ -16,6 +16,9 @@
 # 6.Circuit Connection
 ![image](https://user-images.githubusercontent.com/119602014/212534331-cf891787-b120-4ea2-a061-2cbe2b89228a.png)
 # 7. Flow Chart
+![flowchart bitmap image](https://user-images.githubusercontent.com/119654831/212591051-a082093a-87dd-45e6-9652-4939b339eabf.png)
+
+
 
 
 
