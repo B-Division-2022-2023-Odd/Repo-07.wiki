@@ -10,7 +10,7 @@
 # 5.Model (assembled)
 ![Screenshot (39)](https://user-images.githubusercontent.com/119602014/212594634-18837724-fba0-4f05-bdb4-0b11bcb2ba9b.png)
 
-1.Model top view
+1.Model Top View
 ![Screenshot (43)](https://user-images.githubusercontent.com/119602014/212595183-5401b1ce-81aa-4e08-8ae8-e69d1e5da299.png)
 
 2.Model Right View
