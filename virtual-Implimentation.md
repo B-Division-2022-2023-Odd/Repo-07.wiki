@@ -27,17 +27,17 @@
 
 |Sl.No.|Part Name|Materials with which the parts are made up of|Description about part|Quantity required|Fabrication process if needed|
 |------|---------|---------------------------------------------|----------------------|-----------------|-----------------------------|
-|01.|5mm Bolt|Steel| |6| |
-|02.|5mm Nut|Steel| |6| |
-|03.|DC Nut| | |1| |
-|04.|Metal body|Steel| |1| |
-|04.|Motar| | |1| |
-|05.|Nylon Sleev Pipe| | |2| |
-|06.|Plate 1| | |2| |
-|07.|Plate 2| | |1| |
-|08.|Fabric|Polyster| |1| |
-|09.|Tape roll| | |1| |
-|10.|Box| | |1| |
+|01.|5mm Bolt|Steel|D=5mm,h=100mm |6|--|
+|02.|5mm Nut|Steel| D=5mm,h=5mm|6|-- |
+|03.|DC Nut| Steel| D=12.1mm,h=5mm|1|--| 
+|04.|Metal body|Aluminium| l=40mm,b=24mm,h=330mm|1|cutting,welding |
+|04.|Motar| | 60 rpm|1| --|
+|05.|Nylon Sleev Pipe| Nylon|  D=8mm , l=279.4mm|2|--|
+|06.| Body Plate | Acrylic sheet| l1=l2=b1=b2=76.2mm, l3=50.8,b3=304.8mm,h=6mm|2|Leser cutting |
+|07.| Side Plate | Acrylic sheet| l=76.2mm,b=76.2mm,h=6mm|1| Leser cutting|
+|08.| Conveyor Fabric|Polyster|L=203.2,b=457.2,D=8mm |1| --|
+|09.|Tape roll|polymer | |1|-- |
+|10.|Box|Card board |l=127mm,b=101.6mm,h=101.6mm |1|-- |
 
 
 
