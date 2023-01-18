@@ -1,4 +1,4 @@
- # 3D Models 
+  # 3D Models 
 
 # 1.Conveyor
 ![Screenshot (27)](https://user-images.githubusercontent.com/119602014/212532955-9ea7a263-0932-483a-bdee-f210c8d57c42.png)
@@ -23,7 +23,21 @@
 ![image](https://user-images.githubusercontent.com/119602014/212534331-cf891787-b120-4ea2-a061-2cbe2b89228a.png)
 # 7. Flow Chart
 ![flowchart bitmap image](https://user-images.githubusercontent.com/119654831/212591051-a082093a-87dd-45e6-9652-4939b339eabf.png)
- 
+
+
+|Sl.No.|Part Name|Materials with which the parts are made up of|Description about part|Quantity required|Fabrication process if needed|
+|------|---------|---------------------------------------------|----------------------|-----------------|-----------------------------|
+|01.|5mm Bolt|Steel| |6| |
+|02.|5mm Nut|Steel| |6| |
+|03.|DC Nut| | |1| |
+|04.|Metal body|Steel| |1| |
+|04.|Motar| | |1| |
+|05.|Nylon Sleev Pipe| | |2| |
+|06.|Plate 1| | |2| |
+|07.|Plate 2| | |1| |
+|08.|Fabric|Polyster| |1| |
+|09.|Tape roll| | |1| |
+|10.|Box| | |1| |
 
 
 
