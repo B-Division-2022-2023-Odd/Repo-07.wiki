@@ -24,7 +24,7 @@
 # 7. Flow Chart
 ![flowchart bitmap image](https://user-images.githubusercontent.com/119654831/212591051-a082093a-87dd-45e6-9652-4939b339eabf.png)
 
-
+# 8.Bill of Materials 
 |Sl.No.|Part Name|Materials with which the parts are made up of|Description about part|Quantity required|Fabrication process if needed|
 |------|---------|---------------------------------------------|----------------------|-----------------|-----------------------------|
 |01.|5mm Bolt|Steel|D=5mm,h=100mm |6|--|
