@@ -20,6 +20,9 @@
 
 
 # 6.Circuit Connection
+# circuit connection of IR sensor 
+![WhatsApp Image 2023-01-20 at 17 57 29 (1)](https://user-images.githubusercontent.com/120721737/213695628-3f4d129d-33f9-480e-a1c8-8682c00e68ab.jpeg)
+
 ![image](https://user-images.githubusercontent.com/119602014/212534331-cf891787-b120-4ea2-a061-2cbe2b89228a.png)
 # 7. Flow Chart
 ![flowchart bitmap image](https://user-images.githubusercontent.com/119654831/212591051-a082093a-87dd-45e6-9652-4939b339eabf.png)
