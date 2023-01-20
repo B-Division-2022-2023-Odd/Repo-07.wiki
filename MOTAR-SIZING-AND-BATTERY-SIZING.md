@@ -17,6 +17,7 @@ M=739.78kg/m3
 
 
 
+
 *Our Model contains 6 5mm Nut
 
 Volume of 1 5mm Nut=0.314cm^3
@@ -30,9 +31,11 @@ M=14.789kg/m3
 
 
 
+
 *Our Model contains 4mm nut
 
 Volume of 4mm nut=0.31
+
 
 
 
@@ -54,11 +57,13 @@ M=40.05g
 
 
 
+
 *Our Model contains 1 Side Plates
 
 Volume of Side plate=34.83cm^3
 Density=1.15kg/m3
 M=40.05g
+
 
 
 
@@ -70,6 +75,7 @@ Volume of box=203.2cm^3
 Density of the cardboard=1.55kg/m3
 
 M=314.96g
+
 
 
 
@@ -87,6 +93,7 @@ M=40.02g
 
 
 
+
 *Our Model contains 1 Conveyor Belt
 
 Volume of the Conveyor Belt=36.57cm^3
@@ -98,11 +105,13 @@ M=44.98g
 
 
 
+
 *Our Model contains Torque DC Motar
 
 Volume=5464.2cm^3
 
 Density=5.464kg/m3
+
 
 
 
