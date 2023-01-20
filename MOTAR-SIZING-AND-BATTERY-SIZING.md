@@ -58,6 +58,8 @@ IR Sensor
 Total current=270mA
 
 SOF 1.2 =324mA
+Therefore,
+Required Adopter is 12v & 0.5A
 
 
 
