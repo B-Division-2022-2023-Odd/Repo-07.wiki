@@ -57,7 +57,7 @@ IR Sensor
      load current=20mA
 Total current=270mA
 
-SOF 1.2 =
+SOF 1.2 =324mA
 
 
 
