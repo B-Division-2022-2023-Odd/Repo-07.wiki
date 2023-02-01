@@ -10,9 +10,9 @@ Volume of 1 5mm bolt=15.707cm^3
 
 Volume of 6 5mm bolt=94.24cm^3
 
-Density=7.85kg/m3
+Density=7.85g/cm3
 
-M=739.78kg/m3
+M=739.78g/cm3
 
 
 
@@ -24,9 +24,9 @@ Volume of 1 5mm Nut=0.314cm^3
 
 Volume of 6 5mm Nut=1.884cm^3
 
-Density=7.85kg/m3
+Density=7.85g/cm3
 
-M=14.789kg/m3
+M=14.789g/cm3
 
 
 
@@ -49,7 +49,7 @@ Volume of 2nd Body Plate=36.57cm^3
 
 Total Volume of Body Plates=106.24cm^3
 
-Density of Acrylic Sheet=1.15kg/m3
+Density of Acrylic Sheet=1.15g/cm3
 
 M=40.05g
 
@@ -61,7 +61,7 @@ M=40.05g
 *Our Model contains 1 Side Plates
 
 Volume of Side plate=34.83cm^3
-Density=1.15kg/m3
+Density=1.15g/cm3
 M=40.05g
 
 
@@ -72,7 +72,7 @@ M=40.05g
 
 Volume of box=203.2cm^3
 
-Density of the cardboard=1.55kg/m3
+Density of the cardboard=1.55g/cm3
 
 M=314.96g
 
@@ -86,7 +86,7 @@ Volume of Sleeve pipe(hollow cylinder)=17.55cm^3
 
 Volume of 2 Sleeve pipe(hollow cylinder)=35.11cm^3
 
-Density of the Sleeve Pipe=1.14kg/m3
+Density of the Sleeve Pipe=1.14g/cm3
 
 M=40.02g
 
@@ -98,19 +98,22 @@ M=40.02g
 
 Volume of the Conveyor Belt=36.57cm^3
 
-Density=1.23kg/m3
+Density=1.23g/m3
 
 M=44.98g
 
 
 
 
+* Total mass=1314.06
 
-*Our Model contains Torque DC Motar
+  T=m*g*D/2
 
-Volume=5464.2cm^3
+  T=1314.06(9.8)(0.8/2)
 
-Density=5.464kg/m3
+T=5151.1g/cm^3==5.15 kg/cm^3
+
+     Therefore we do take 30 RPM Dc motor.
 
 
 
@@ -120,7 +123,7 @@ Density=5.464kg/m3
 
 # Battery Sizing
 
-1 30rpm DC Motar 
+1 30rpm DC Motor 
      load current =250mA
 
 
