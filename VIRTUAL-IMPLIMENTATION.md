@@ -49,7 +49,7 @@ Whole Connection
 |05.|Nylon Sleev Pipe| Nylon|  D=8mm , l=279.4mm|2|--|
 |06.| Body Plate | Acrylic sheet| l1=l2=b1=b2=76.2mm, l3=50.8,b3=304.8mm,h=6mm|2|Leser cutting |
 |07.| Side Plate | Acrylic sheet| l=76.2mm,b=76.2mm,h=6mm|1| Leser cutting|
-|08.| Conveyor Fabric|Polyster|L=203.2,b=457.2,D=8mm |1| --|
+|08.| Conveyor Fabric|Polyster|L=203.2,b=457.2,Thickness=1mm |1| --|
 |09.|Tape roll|polymer | |1|-- |
 |10.|Box|Card board |l=127mm,b=101.6mm,h=101.6mm |1|-- |
 
