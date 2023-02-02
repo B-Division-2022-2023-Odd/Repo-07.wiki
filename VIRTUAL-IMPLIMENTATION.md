@@ -41,8 +41,8 @@ Whole Connection
 # 8.Bill of Materials 
 |Sl.No.|Part Name|Materials with which the parts are made up of|Description about part|Quantity required|Fabrication process if needed|
 |------|---------|---------------------------------------------|----------------------|-----------------|-----------------------------|
-|01.|5mm Bolt|Steel|D=5mm,h=100mm |6|--|
-|02.|5mm Nut|Steel| D=5mm,h=5mm|6|-- |
+|01.|5mm Bolt|Steel|D=5mm,h=100mm |10|--|
+|02.|5mm Nut|Steel| D=5mm,h=5mm|10|-- |
 |03.|DC Nut| Steel| D=12.1mm,h=5mm|1|--| 
 |04.|Metal body|Aluminium| l=40mm,b=24mm,h=330mm|1|cutting,welding |
 |04.|Motar| | 60 rpm|1| --|
